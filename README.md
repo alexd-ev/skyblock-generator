@@ -71,7 +71,7 @@ cmake --build build --config Release
 ```
 
 # Packaging the Code
-First [build](#building-and-running-the-code), then package:
+First [build](#building-and-running-the-code), then package via IDE or run:
 ```bash
 cd build
 cpack -C Release
