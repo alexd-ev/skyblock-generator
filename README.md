@@ -27,7 +27,7 @@ tar -xvf skyblock-generator-1.0.0-Linux.tar.gz
 ```
 
 ### macOS
-See [Packaging the Code](#packaging-the-code). Then locate the package in `build/`.
+See [Packaging the Code](#packaging-the-code). Then locate the package in [`build/`](build).
 
 To build and run the code, [CMake 3.20+](https://cmake.org/download/) is required. Alongside a C++ compiler that supports C++23+ such as [g++15](https://ftp.gnu.org/gnu/gcc/gcc-15.2.0/) as well as a build engine such as [make](https://ftp.gnu.org/gnu/make/).
 
